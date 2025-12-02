@@ -1,0 +1,97 @@
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #071a2f;
+    color: #dcdcdc;
+    margin: 0;
+    padding: 0;
+}
+
+/* Cabeçalho */
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 2rem;
+  background-color: #001f3f;
+  color: #ffa500;
+  flex-wrap: wrap;
+}
+
+header h1 {
+  margin: 0;
+  font-size: 2rem;
+  flex: 1 1 200px;
+}
+
+nav ul {
+  display: flex;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  gap: 1.5rem;
+  flex: 2 1 300px;
+  justify-content: flex-end;
+}
+
+nav ul li a {
+  color: #ffa500;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+nav ul li a:hover {
+  color: #fff8e7;
+}
+
+/* Seções Cardápio e Bebidas */
+section#cardapio, section#bebidas {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.5rem;
+  padding: 2rem;
+  background-color: #0d1b2a;
+  border-radius: 8px;
+  justify-content: center;
+}
+
+/* Itens em quadradinhos */
+.item {
+    background-color: #1b263b;
+    border-radius: 12px;
+    padding: 1rem;
+    box-shadow: 0 4px 8px rgba(255, 136, 0, 0.4);
+    color: #e0e1dd;
+    text-align: center;
+    width: 220px;
+    transition: transform 0.25s ease;
+    cursor: pointer;
+}
+
+.item:hover {
+    transform: scale(1.05);
+    box-shadow: 0 6px 12px rgba(255, 136, 0, 0.7);
+}
+
+.item img {
+    width: 100%;
+    border-radius: 12px;
+    margin-bottom: 0.7rem;
+    border: 2px solid #ffa500;
+}
+
+.item h3 {
+    margin-top: 0;
+    margin-bottom: 0.3rem;
+    font-weight: 700;
+    color: #ff851b;
+}
+
+
+footer {
+  background-color: #001f3f;
+  color: #ffa500;
+  padding: 1rem 2rem;
+  text-align: center;
+  border-radius: 0 0 8px 8px;
+}
